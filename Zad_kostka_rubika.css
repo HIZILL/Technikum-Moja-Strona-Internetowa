@@ -1,0 +1,993 @@
+
+body{
+    background-color: #E0E0E0;
+    margin: 0px 0px;
+
+}
+
+
+
+
+.header{
+    text-align: center;
+    width: auto;
+    height: auto;
+}
+
+
+
+
+.k_1{
+    margin-top:50px;
+    margin-bottom:50px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+
+
+
+
+
+
+
+
+
+
+/* MAIN */
+
+
+#his{
+    background-color: aliceblue;
+    font-family: 'Rubik', sans-serif;
+    padding: 20px 20px;
+}
+
+#his > h2{
+    text-align: center;
+    font-family: 'Rubik Mono One', sans-serif;
+    margin-bottom: 20px;
+}
+
+
+#algo{
+    background-color: yellow;
+    font-family: 'Rubik', sans-serif;
+    padding: 20px 20px;
+}
+
+#algo > h2{
+    text-align: center;
+    font-family: 'Rubik Mono One', sans-serif;
+    margin-bottom: 20px;
+}
+
+
+.algo_3{
+
+  display:inline-block;
+}
+
+
+#per{
+    background-color: #ff8200;
+    font-family: 'Rubik', sans-serif;
+    padding: 20px 20px;
+}
+
+#per > h2{
+    text-align: center;
+    font-family: 'Rubik Mono One', sans-serif;
+    margin-bottom: 20px;
+}
+
+#o_mnie{
+    background-color: #ea1000;
+    font-family: 'Rubik', sans-serif;
+    padding: 20px 20px;
+}
+
+#per > h2{
+    text-align: center;
+    font-family: 'Rubik Mono One', sans-serif;
+    margin-bottom: 20px;
+}
+
+#kon{
+    background-color: #5097d7;
+    font-family: 'Rubik', sans-serif;
+    padding: 20px 20px;
+}
+
+#kon > h2{
+    text-align: center;
+    font-family: 'Rubik Mono One', sans-serif;
+    margin-bottom: 20px;
+}
+
+#zad{
+    background-color: #6dd73f;
+    font-family: 'Rubik', sans-serif;
+    padding: 20px 20px;
+}
+
+#zad > h2{
+    text-align: center;
+    font-family: 'Rubik Mono One', sans-serif;
+    margin-bottom: 20px;
+}
+
+#zad > div > a:hover{
+    text-decoration: underline;
+}
+
+
+
+/* MAIN */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* NAPIS LOGO */
+
+a{
+    color:black;
+    text-decoration: none;
+}
+
+
+/* STYLE */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+#k_2{
+
+    width: 180px;
+    height: 80px;
+    /* margin-top:2px;
+    margin-bottom: 2px; */
+    margin: 2px 2px 2px 2px;
+    display: inline-block;
+    background-color: #f0f8ff;
+    font-size: 16px;
+    font-family: 'Rubik', sans-serif;
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+
+#k_2:hover{
+
+    width: 180px;
+    height: 80px;
+    /* margin-top:2px;
+    margin-bottom: 2px; */
+    margin: 2px 2px 2px 2px;
+    display: inline-block;
+    background-color: #c0c6cc;
+    font-size: 16px;
+    font-family: 'Rubik', sans-serif;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+}
+
+#k_2 p{
+    position:absolute;
+    top:15px;
+    left:55px;
+}
+
+
+#k_2::before{
+    content: url('book.png');
+    left:30px;
+    top:30px;
+    position: absolute;
+}
+
+#k_2:hover::before{
+    content: url('book.png');
+    position: absolute;
+    animation-name: ruch_lewo;
+    animation-duration: 2s;
+    animation-delay: 0s;
+    animation-timing-function: linear;
+    animation-fill-mode: both;
+    animation-iteration-count: infinite;
+}
+@keyframes ruch_lewo{
+
+25%{
+    transform: rotate(-30deg);
+}
+
+50%{
+    transform: rotate(0deg);
+}
+
+75%{
+    transform: rotate(30deg);
+}
+
+100%{
+    transform: rotate(0deg);
+}
+
+}
+
+ #k_2::after{
+    content: url('book.png');
+    top:30px;
+    right: 30px;
+    position: absolute;
+}
+
+#k_2:hover::after{
+    content: url('book.png');
+    top:30px;
+    right: 30px;
+    position: absolute;
+    animation-name: ruch_prawo;
+    animation-duration: 2s;
+    animation-delay: 0s;
+    animation-timing-function: linear;
+    animation-fill-mode: both;
+    animation-iteration-count: infinite;
+}
+
+@keyframes ruch_prawo{
+
+25%{
+    transform: rotate(30deg);
+}
+
+50%{
+    transform: rotate(0deg);
+}
+
+75%{
+    transform: rotate(-30deg);
+}
+
+100%{
+    transform: rotate(0deg);
+}
+}
+
+
+
+#k_3{
+
+    width: 180px;
+    height: 80px;
+    margin: 2px 2px 2px 2px;
+    display: inline-block;
+    background-color: yellow;
+    font-size: 16px;
+    font-family: 'Rubik', sans-serif;
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+
+#k_3:hover{
+
+    width: 180px;
+    height: 80px;
+    margin: 2px 2px 2px 2px;
+    display: inline-block;
+    background-color: #cccc00;
+    font-size: 16px;
+    font-family: 'Rubik', sans-serif;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+}
+
+#k_3 p{
+    position:absolute;
+    top:15px;
+    left:45px;
+}
+
+
+#k_3::before{
+    content: url('book.png');
+    left:20px;
+    top:30px;
+    position: absolute;
+}
+
+#k_3:hover::before{
+    content: url('book.png');
+    position: absolute;
+    animation-name: ruch_lewo;
+    animation-duration: 2s;
+    animation-delay: 0s;
+    animation-timing-function: linear;
+    animation-fill-mode: both;
+    animation-iteration-count: infinite;
+}
+@keyframes ruch_lewo{
+
+25%{
+    transform: rotate(-30deg);
+}
+
+50%{
+    transform: rotate(0deg);
+}
+
+75%{
+    transform: rotate(30deg);
+}
+
+100%{
+    transform: rotate(0deg);
+}
+
+}
+
+ #k_3::after{
+    content: url('book.png');
+    top:30px;
+    right: 20px;
+    position: absolute;
+}
+
+#k_3:hover::after{
+    content: url('book.png');
+    position: absolute;
+    animation-name: ruch_prawo;
+    animation-duration: 2s;
+    animation-delay: 0s;
+    animation-timing-function: linear;
+    animation-fill-mode: both;
+    animation-iteration-count: infinite;
+}
+
+@keyframes ruch_prawo{
+
+25%{
+    transform: rotate(30deg);
+}
+
+50%{
+    transform: rotate(0deg);
+}
+
+75%{
+    transform: rotate(-30deg);
+}
+
+100%{
+    transform: rotate(0deg);
+}
+}
+
+
+
+
+
+
+
+
+
+#k_4{
+
+    width: 180px;
+    height: 80px;
+    margin: 2px 2px 2px 2px;
+    display: inline-block;
+    background-color: #ff8200;
+    font-size: 16px;
+    font-family: 'Rubik', sans-serif;
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+
+#k_4:hover{
+
+    width: 180px;
+    height: 80px;
+    margin: 2px 2px 2px 2px;
+    display: inline-block;
+    background-color: #cc6800;
+    font-size: 16px;
+    font-family: 'Rubik', sans-serif;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+}
+
+#k_4 p{
+    position:absolute;
+    top:15px;
+    left:40px;
+}
+
+
+#k_4::before{
+    content: url('book.png');
+    left:15px;
+    top:30px;
+    position: absolute;
+}
+
+#k_4:hover::before{
+    content: url('book.png');
+    position: absolute;
+    animation-name: ruch_lewo;
+    animation-duration: 2s;
+    animation-delay: 0s;
+    animation-timing-function: linear;
+    animation-fill-mode: both;
+    animation-iteration-count: infinite;
+}
+@keyframes ruch_lewo{
+
+25%{
+    transform: rotate(-30deg);
+}
+
+50%{
+    transform: rotate(0deg);
+}
+
+75%{
+    transform: rotate(30deg);
+}
+
+100%{
+    transform: rotate(0deg);
+}
+
+}
+
+ #k_4::after{
+    content: url('book.png');
+    top:30px;
+    right: 15px;
+    position: absolute;
+}
+
+#k_4:hover::after{
+    content: url('book.png');
+    position: absolute;
+    animation-name: ruch_prawo;
+    animation-duration: 2s;
+    animation-delay: 0s;
+    animation-timing-function: linear;
+    animation-fill-mode: both;
+    animation-iteration-count: infinite;
+}
+
+@keyframes ruch_prawo{
+
+25%{
+    transform: rotate(30deg);
+}
+
+50%{
+    transform: rotate(0deg);
+}
+
+75%{
+    transform: rotate(-30deg);
+}
+
+100%{
+    transform: rotate(0deg);
+}
+}
+
+
+
+
+#k_5{
+
+    width: 180px;
+    height: 80px;
+    margin: 2px 2px 2px 2px;
+    display: inline-block;
+    background-color: #ea1000;
+    font-size: 16px;
+    font-family: 'Rubik', sans-serif;
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+
+#k_5:hover{
+
+    width: 180px;
+    height: 80px;
+    margin: 2px 2px 2px 2px;
+    display: inline-block;
+    background-color: #bb0c00;
+    font-size: 16px;
+    font-family: 'Rubik', sans-serif;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+}
+
+#k_5 p{
+    position:absolute;
+    top:15px;
+    left:65px;
+}
+
+
+#k_5::before{
+    content: url('book.png');
+    left:35px;
+    top:30px;
+    position: absolute;
+}
+
+#k_5:hover::before{
+    content: url('book.png');
+    position: absolute;
+    animation-name: ruch_lewo;
+    animation-duration: 2s;
+    animation-delay: 0s;
+    animation-timing-function: linear;
+    animation-fill-mode: both;
+    animation-iteration-count: infinite;
+}
+@keyframes ruch_lewo{
+
+25%{
+    transform: rotate(-30deg);
+}
+
+50%{
+    transform: rotate(0deg);
+}
+
+75%{
+    transform: rotate(30deg);
+}
+
+100%{
+    transform: rotate(0deg);
+}
+
+}
+
+ #k_5::after{
+    content: url('book.png');
+    top:30px;
+    right:35px;
+    position: absolute;
+}
+
+#k_5:hover::after{
+    content: url('book.png');
+    position: absolute;
+    animation-name: ruch_prawo;
+    animation-duration: 2s;
+    animation-delay: 0s;
+    animation-timing-function: linear;
+    animation-fill-mode: both;
+    animation-iteration-count: infinite;
+}
+
+@keyframes ruch_prawo{
+
+25%{
+    transform: rotate(30deg);
+}
+
+50%{
+    transform: rotate(0deg);
+}
+
+75%{
+    transform: rotate(-30deg);
+}
+
+100%{
+    transform: rotate(0deg);
+}
+}
+
+
+
+
+#k_6{
+
+    width: 180px;
+    height: 80px;
+    margin: 2px 2px 2px 2px;
+    display: inline-block;
+    background-color: #5097d7;
+    font-size: 16px;
+    font-family: 'Rubik', sans-serif;
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+
+#k_6:hover{
+
+    width: 180px;
+    height: 80px;
+    margin: 2px 2px 2px 2px;
+    display: inline-block;
+    background-color: #4078ac;
+    font-size: 16px;
+    font-family: 'Rubik', sans-serif;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+}
+
+#k_6 p{
+    position:absolute;
+    top:15px;
+    left:55px;
+}
+
+
+#k_6::before{
+    content: url('book.png');
+    left:30px;
+    top:30px;
+    position: absolute;
+}
+
+#k_6:hover::before{
+    content: url('book.png');
+    position: absolute;
+    animation-name: ruch_lewo;
+    animation-duration: 2s;
+    animation-delay: 0s;
+    animation-timing-function: linear;
+    animation-fill-mode: both;
+    animation-iteration-count: infinite;
+}
+@keyframes ruch_lewo{
+
+25%{
+    transform: rotate(-30deg);
+}
+
+50%{
+    transform: rotate(0deg);
+}
+
+75%{
+    transform: rotate(30deg);
+}
+
+100%{
+    transform: rotate(0deg);
+}
+
+}
+
+ #k_6::after{
+    content: url('book.png');
+    top:30px;
+    right:30px;
+    position: absolute;
+}
+
+#k_6:hover::after{
+    content: url('book.png');
+    position: absolute;
+    animation-name: ruch_prawo;
+    animation-duration: 2s;
+    animation-delay: 0s;
+    animation-timing-function: linear;
+    animation-fill-mode: both;
+    animation-iteration-count: infinite;
+}
+
+@keyframes ruch_prawo{
+
+25%{
+    transform: rotate(30deg);
+}
+
+50%{
+    transform: rotate(0deg);
+}
+
+75%{
+    transform: rotate(-30deg);
+}
+
+100%{
+    transform: rotate(0deg);
+}
+}
+
+
+
+#k_7{
+
+    width: 180px;
+    height: 80px;
+    margin: 2px 2px 2px 2px;
+    display: inline-block;
+    background-color: #6dd73f;
+    font-size: 16px;
+    font-family: 'Rubik', sans-serif;
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+
+#k_7:hover{
+
+    width: 180px;
+    height: 80px;
+    margin: 2px 2px 2px 2px;
+    display: inline-block;
+    background-color: #57ac32;
+    font-size: 16px;
+    font-family: 'Rubik', sans-serif;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+}
+
+#k_7 p{
+    position:absolute;
+    top:15px;
+    left:55px;
+}
+
+
+#k_7::before{
+    content: url('book.png');
+    left:30px;
+    top:30px;
+    position: absolute;
+}
+
+#k_7:hover::before{
+    content: url('book.png');
+    position: absolute;
+    animation-name: ruch_lewo;
+    animation-duration: 2s;
+    animation-delay: 0s;
+    animation-timing-function: linear;
+    animation-fill-mode: both;
+    animation-iteration-count: infinite;
+}
+@keyframes ruch_lewo{
+
+25%{
+    transform: rotate(-30deg);
+}
+
+50%{
+    transform: rotate(0deg);
+}
+
+75%{
+    transform: rotate(30deg);
+}
+
+100%{
+    transform: rotate(0deg);
+}
+
+}
+
+ #k_7::after{
+    content: url('book.png');
+    top:30px;
+    right:30px;
+    position: absolute;
+}
+
+#k_7:hover::after{
+    content: url('book.png');
+    position: absolute;
+    animation-name: ruch_prawo;
+    animation-duration: 2s;
+    animation-delay: 0s;
+    animation-timing-function: linear;
+    animation-fill-mode: both;
+    animation-iteration-count: infinite;
+}
+
+@keyframes ruch_prawo{
+
+25%{
+    transform: rotate(30deg);
+}
+
+50%{
+    transform: rotate(0deg);
+}
+
+75%{
+    transform: rotate(-30deg);
+}
+
+100%{
+    transform: rotate(0deg);
+}
+}
+
+/* STYLE */
+
+
+
+
+
+
+
+
+
+
+.b{
+font-family: 'Rubik Mono One', sans-serif;
+text-align: center;
+font-size:45px;
+color:aliceblue;
+
+}
+
+.z{
+    font-family: 'Rubik Mono One', sans-serif;
+    text-align: center;
+    font-size:45px;
+    color:yellow;
+
+}
+
+.p{
+    font-family: 'Rubik Mono One', sans-serif;
+    text-align: center;
+    font-size:45px;
+    color:#ff8200;
+}
+
+.cz{
+    font-family: 'Rubik Mono One', sans-serif;
+    text-align: center;
+    font-size:45px;
+    color: #ea1000;
+}
+
+.ni{
+    font-family: 'Rubik Mono One', sans-serif;
+    text-align: center;
+    font-size:45px;
+    color:#5097d7;
+}
+
+.zi{
+    font-family: 'Rubik Mono One', sans-serif;
+    text-align: center;
+    font-size:45px;
+    color: #6dd73f;
+}
+
+
+/* POŁOZENIE */
+
+.poz{
+    text-align: center;
+    padding: 0px 0px;
+    }
+
+    .logo_1{
+        margin-top:20px;
+        margin-right:20px;
+        display: inline-block;
+
+    }
+
+    .logo_2{
+        margin-top:20px;
+        margin-right:20px;
+        display: inline-block;
+        font-family: 'Rubik Mono One', sans-serif;
+
+    }
+
+    .logo_2 > h2{
+
+        display: inline-block;
+        font-family: 'Rubik Mono One', sans-serif;
+        font-size: 20px;
+    }
+
+
+
+
+/* POŁOZENIE */
+
+
+/* NAPIS LOGO */
+
+
+
+
+
+
+
+/* STOPA */
+
+.stopa{
+    margin-top:40px;
+    width: auto;
+    height:70px;
+    background-color: black;
+    color:white;
+    float: bottom;
+    text-align: center;
+
+}
+
+.stopa  h3{
+padding-top: 25px;
+}
+
+
+/* STOPA */
+
+
+
+
+
+
